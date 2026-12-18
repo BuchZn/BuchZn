@@ -2,7 +2,7 @@
 
 ### A studying C/Python developer
 
-- 🔭 I'm currently working on **An QR-Code Commandline Tool**
+- 🔭 I'm currently working on **https://www.fourteenrules.com/**
 
 - 🌱 I'm currently learning **Verilog,Python Machine learning**
 
